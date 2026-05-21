@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Venkata Sales Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="min-h-screen bg-slate-950 font-sans text-slate-100">
+    <div class="min-h-screen lg:grid lg:h-screen lg:grid-cols-[280px_1fr] lg:overflow-hidden">
+      <aside class="hidden border-r border-slate-800 bg-slate-900 text-slate-100 lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:overflow-y-auto">
+        <div class="border-b border-slate-800 px-6 py-7">
+          <p class="text-2xl font-bold">Creator Hub</p>
+        </div>
+        <nav class="flex-1 space-y-1.5 px-4 py-6" aria-label="Sidebar navigation">
+          <a href="#kpi-title" class="block rounded-xl bg-slate-800 px-4 py-2.5 font-semibold text-white ring-1 ring-inset ring-slate-700">KPI Dashboard</a>
+          <a href="#drivers-title" class="block rounded-xl px-4 py-2.5 text-slate-300 transition hover:bg-slate-800 hover:text-white">Drivers</a>
+          <a href="#ops-title" class="block rounded-xl px-4 py-2.5 text-slate-300 transition hover:bg-slate-800 hover:text-white">Operational Details</a>
+        </nav>
+        <div class="mt-auto border-t border-slate-800 px-6 py-6">
+          <p class="text-sm font-semibold">Social Accounts</p>
+          <p class="mt-1 text-xs text-slate-400">Instagram | TikTok | YouTube</p>
+        </div>
+      </aside>
+
+      <div class="flex min-h-screen min-w-0 flex-col lg:h-screen">
+        <header class="sticky top-0 z-30 border-b border-slate-800 bg-slate-900/95 backdrop-blur">
+          <div class="flex w-full flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+            <div class="w-full text-center sm:flex-1">
+              <p class="text-sm font-semibold uppercase tracking-[0.2em] text-indigo-400 sm:text-base">Dashboard</p>
+              <h1 class="text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl">Campaign & Revenue Overview</h1>
+            </div>
+            <div class="flex w-full items-center justify-end gap-2 sm:w-auto">
+              <button class="rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-sm font-semibold text-slate-200 sm:px-4">Download Report</button>
+              <button class="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white shadow-sm">New Campaign</button>
+            </div>
+          </div>
+          <div class="w-full px-4 pb-4 sm:px-6 lg:hidden">
+            <nav class="flex flex-wrap gap-2" aria-label="Mobile section navigation">
+              <a href="#kpi-title" class="rounded-lg bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-100">KPI</a>
+              <a href="#drivers-title" class="rounded-lg bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-100">Drivers</a>
+              <a href="#ops-title" class="rounded-lg bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-100">Operations</a>
+            </nav>
+          </div>
+        </header>
+
+        <main class="flex w-full flex-1 flex-col gap-6 overflow-y-auto px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
+          <section aria-labelledby="kpi-title" class="rounded-2xl border border-slate-800 bg-slate-900 p-5 shadow-sm sm:p-6">
+            <div class="mb-4 flex flex-wrap items-end justify-between gap-2">
+              <div>
+                <h2 id="kpi-title" class="text-xl font-bold">KPI</h2>
+                <p class="text-sm text-slate-400">Top metrics only</p>
+              </div>
+              <p class="rounded-full bg-indigo-950 px-3 py-1 text-xs font-semibold text-indigo-300">15% commission per sale</p>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3">
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <p class="text-sm font-semibold text-slate-300">Volume</p>
+                <p class="mt-2 text-3xl font-bold">430</p>
+                <p class="text-sm text-slate-400">Sales | Signups 6,200 | Active 4,100 | Impressions 360k</p>
+              </article>
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <p class="text-sm font-semibold text-slate-300">Revenue</p>
+                <p class="mt-2 text-3xl font-bold">8.22%</p>
+                <p class="text-sm text-slate-400">Engagement rate | Interactions 29,600 | Conversion 0.12%</p>
+              </article>
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <p class="text-sm font-semibold text-slate-300">Retention</p>
+                <p class="mt-2 text-3xl font-bold">79%</p>
+                <p class="text-sm text-slate-400">Persistence | Churn 4.8% | Completion 86%</p>
+              </article>
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <p class="text-sm font-semibold text-slate-300">Performance</p>
+                <p class="mt-2 text-3xl font-bold">430</p>
+                <p class="text-sm text-slate-400">Conversions | CTR 3.42% | Conversion rate 0.12%</p>
+              </article>
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <p class="text-sm font-semibold text-slate-300">Satisfaction</p>
+                <p class="mt-2 text-3xl font-bold">88%</p>
+                <p class="text-sm text-slate-400">CSAT (NPS 62)</p>
+              </article>
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <p class="text-sm font-semibold text-slate-300">Efficiency</p>
+                <p class="mt-2 text-3xl font-bold">$29.30</p>
+                <p class="text-sm text-slate-400">Cost per outcome | Margin 62.3% | Lead time 2.8 days</p>
+              </article>
+            </div>
+          </section>
+
+          <section aria-labelledby="drivers-title" class="rounded-2xl border border-slate-800 bg-slate-900 p-5 shadow-sm sm:p-6">
+            <div class="mb-4">
+              <h2 id="drivers-title" class="text-xl font-bold">Drivers</h2>
+              <p class="text-sm text-slate-400">What is influencing conversion and commission</p>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4 xl:grid-cols-2">
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <h3 class="font-semibold">Conversion by stage</h3>
+                <p class="mt-3 text-sm text-slate-300">Impressions 360k -> Visits 38.4k -> Qualified 6.2k -> Sales 430</p>
+              </article>
+
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <h3 class="font-semibold">Performance by platform</h3>
+                <div class="mt-3 space-y-2 text-sm">
+                  <p class="flex items-center justify-between"><span>Instagram</span><strong>3.00x return</strong></p>
+                  <p class="flex items-center justify-between"><span>YouTube</span><strong>2.44x return</strong></p>
+                  <p class="flex items-center justify-between"><span>TikTok</span><strong>2.43x return</strong></p>
+                </div>
+              </article>
+
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <h3 class="font-semibold">Quality</h3>
+                <p class="mt-3 text-sm text-slate-300">Qualified leads 16.1% | Attendance 72% | Pass 68%</p>
+              </article>
+
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <h3 class="font-semibold">Performance by product</h3>
+                <p class="mt-3 text-sm text-slate-300">Top commission: Product B ($1,980). Best conversion volume: Product A (180).</p>
+              </article>
+
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <h3 class="font-semibold">Activity</h3>
+                <p class="mt-3 text-sm text-slate-300">IG: 40 posts, 110 stories, 58 reels | TT: 28 posts, 36 stories, 74 videos | YT: 16 posts, 22 reels, 48 videos</p>
+              </article>
+
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <h3 class="font-semibold">Engagement</h3>
+                <p class="mt-3 text-sm text-slate-300">IG: 5.6k likes, 1.7k comments, 1.3k shares, 1.2k saves | TT: 7.6k, 1.9k, 2.1k, 1k | YT: 4.3k, 1.2k, 0.9k, 0.8k</p>
+              </article>
+            </div>
+          </section>
+
+          <section aria-labelledby="ops-title" class="rounded-2xl border border-slate-800 bg-slate-900 p-5 shadow-sm sm:p-6">
+            <div class="mb-4">
+              <h2 id="ops-title" class="text-xl font-bold">Operational Details</h2>
+              <p class="text-sm text-slate-400">Tables, alerts, filtered lists, and FAQ answers</p>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4 xl:grid-cols-2">
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <h3 class="font-semibold">Product table</h3>
+                <div class="mt-3 overflow-x-auto">
+                  <table class="min-w-full text-left text-sm">
+                    <thead>
+                      <tr class="border-b border-slate-700 text-slate-400">
+                        <th class="px-2 py-2">Product</th>
+                        <th class="px-2 py-2">Price</th>
+                        <th class="px-2 py-2">Commission</th>
+                        <th class="px-2 py-2">Conversions</th>
+                        <th class="px-2 py-2">ROI</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr class="border-b border-slate-700">
+                        <td class="px-2 py-2 font-semibold">Product A</td>
+                        <td class="px-2 py-2">$50</td>
+                        <td class="px-2 py-2">$1,350</td>
+                        <td class="px-2 py-2">180</td>
+                        <td class="px-2 py-2">136.8%</td>
+                      </tr>
+                      <tr class="border-b border-slate-700">
+                        <td class="px-2 py-2 font-semibold">Product B</td>
+                        <td class="px-2 py-2">$120</td>
+                        <td class="px-2 py-2">$1,980</td>
+                        <td class="px-2 py-2">110</td>
+                        <td class="px-2 py-2">180.9%</td>
+                      </tr>
+                      <tr>
+                        <td class="px-2 py-2 font-semibold">Product C</td>
+                        <td class="px-2 py-2">$80</td>
+                        <td class="px-2 py-2">$1,680</td>
+                        <td class="px-2 py-2">140</td>
+                        <td class="px-2 py-2">173.2%</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </article>
+
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <h3 class="font-semibold">Campaigns table</h3>
+                <div class="mt-3 overflow-x-auto">
+                  <table class="min-w-full text-left text-sm">
+                    <thead>
+                      <tr class="border-b border-slate-700 text-slate-400">
+                        <th class="px-2 py-2">Dates</th>
+                        <th class="px-2 py-2">Products</th>
+                        <th class="px-2 py-2">Results</th>
+                        <th class="px-2 py-2">Performance</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr class="border-b border-slate-700">
+                        <td class="px-2 py-2">Apr 11 - Apr 18</td>
+                        <td class="px-2 py-2">B</td>
+                        <td class="px-2 py-2">86 conversions</td>
+                        <td class="px-2 py-2">CTR 3.2%, ROI 189%</td>
+                      </tr>
+                      <tr class="border-b border-slate-700">
+                        <td class="px-2 py-2">Apr 19 - Apr 26</td>
+                        <td class="px-2 py-2">A + B + C</td>
+                        <td class="px-2 py-2">148 conversions</td>
+                        <td class="px-2 py-2">CTR 3.5%, ROI 171%</td>
+                      </tr>
+                      <tr>
+                        <td class="px-2 py-2">Apr 27 - Apr 30</td>
+                        <td class="px-2 py-2">C</td>
+                        <td class="px-2 py-2">72 conversions</td>
+                        <td class="px-2 py-2">CTR 3.0%, ROI 163%</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </article>
+
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <h3 class="font-semibold">Alerts</h3>
+                <ul class="mt-3 space-y-2 text-sm text-slate-200">
+                  <li class="rounded-lg bg-rose-950/40 px-3 py-2 text-rose-200">Drop: TikTok checkout starts down 18% WoW</li>
+                  <li class="rounded-lg bg-emerald-950/40 px-3 py-2 text-emerald-200">Spike: Instagram Product A reels up 22% in 48h</li>
+                  <li class="rounded-lg bg-amber-950/40 px-3 py-2 text-amber-200">Anomaly: YouTube CPC up 14% with flat conversion</li>
+                </ul>
+              </article>
+
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4">
+                <h3 class="font-semibold">Lists with filters</h3>
+                <div class="mt-3 flex flex-wrap gap-2 text-xs font-semibold">
+                  <span class="rounded-full bg-slate-900 px-3 py-1 text-white">Top products</span>
+                  <span class="rounded-full bg-slate-700 px-3 py-1 text-slate-200">Top campaigns</span>
+                  <span class="rounded-full bg-slate-700 px-3 py-1 text-slate-200">Improvement opportunities</span>
+                </div>
+                <div class="mt-3 space-y-2 text-sm text-slate-300">
+                  <p><strong class="text-slate-100">Top products:</strong> B, C, A</p>
+                  <p><strong class="text-slate-100">Top campaigns:</strong> Apr 11-18, Apr 19-26, Apr 27-30</p>
+                  <p><strong class="text-slate-100">Improve:</strong> TikTok mid-funnel, YouTube CPC, scale IG reels</p>
+                </div>
+              </article>
+
+              <article class="rounded-xl border border-slate-700 bg-slate-800 p-4 xl:col-span-2">
+                <h3 class="font-semibold">FAQ answers</h3>
+                <div class="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-5">
+                  <div class="rounded-lg bg-slate-900 p-3 text-sm"><p class="text-slate-400">Commissions</p><p class="font-bold text-slate-100">$5,010</p></div>
+                  <div class="rounded-lg bg-slate-900 p-3 text-sm"><p class="text-slate-400">Top revenue product</p><p class="font-bold text-slate-100">Product B</p></div>
+                  <div class="rounded-lg bg-slate-900 p-3 text-sm"><p class="text-slate-400">Ads converting</p><p class="font-bold text-slate-100">0.12%</p></div>
+                  <div class="rounded-lg bg-slate-900 p-3 text-sm"><p class="text-slate-400">Best return platform</p><p class="font-bold text-slate-100">Instagram (3.00x)</p></div>
+                  <div class="rounded-lg bg-slate-900 p-3 text-sm"><p class="text-slate-400">Best engagement</p><p class="font-bold text-slate-100">TikTok 8.40%</p></div>
+                </div>
+              </article>
+            </div>
+          </section>
+        </main>
+
+        <footer class="w-full px-4 pb-6 sm:px-6 lg:px-8">
+          <div class="rounded-2xl border border-slate-800 bg-slate-900 px-4 py-3 text-center text-xs text-slate-400 sm:text-sm">
+            <p>Copyright © 2026 Venkata Dashboard. All rights reserved.</p>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
